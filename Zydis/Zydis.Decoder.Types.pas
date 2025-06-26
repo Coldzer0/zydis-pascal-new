@@ -461,7 +461,7 @@ type
     // The scale factor for EVEX/MVEX compressed 8-bit displacement values.
     cd8_scale: ZyanU8; // TODO: Could make sense to expose this in the ZydisDecodedInstruction
   end;
-  PZydisDecoderContext = TZydisDecoderContext;
+  PZydisDecoderContext = ^TZydisDecoderContext;
 
 implementation
 
